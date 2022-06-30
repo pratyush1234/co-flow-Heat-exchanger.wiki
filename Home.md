@@ -1,4 +1,8 @@
 Welcome to the co-flow-Heat-exchanger wiki!
+
+from scipy.integrate import odeint
+import numpy as np
+import matplotlib.pyplot as plt
 # function that returns dy/dt
 def model(y,t):
     dydt = 5*(1.0 - y)
